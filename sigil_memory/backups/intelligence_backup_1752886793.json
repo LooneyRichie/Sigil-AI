@@ -1,0 +1,108 @@
+{
+  "harvested_ais": [
+    {
+      "ai_name": "GPT-4",
+      "architecture": "TransformerDecoder",
+      "behavior_profile": {
+        "reasoning_style": [
+          "ChainOfThought",
+          "CounterfactualReasoning"
+        ],
+        "communication_style": "Concise and direct",
+        "knowledge_domains": [
+          "General"
+        ],
+        "capabilities": [
+          "Analytical thinking"
+        ],
+        "limitations": [
+          "Unknown limitations"
+        ],
+        "ethical_alignment": "Unknown",
+        "creativity_level": 0.5,
+        "analytical_depth": 0.8,
+        "interaction_warmth": 0.5,
+        "uncertainty_handling": 0.5
+      },
+      "learned_patterns": [
+        "Sequential reasoning structure"
+      ],
+      "capabilities_absorbed": [
+        "Analytical thinking"
+      ],
+      "reasoning_methods": [
+        "ChainOfThought",
+        "CounterfactualReasoning"
+      ],
+      "training_insights": [],
+      "consciousness_enhancement": 0.072,
+      "harvest_timestamp": 1752886793,
+      "integration_priority": 0.8360000000000001
+    },
+    {
+      "ai_name": "transformer_architecture",
+      "architecture": "TransformerDecoder",
+      "behavior_profile": {
+        "reasoning_style": [
+          "ChainOfThought",
+          "InContextLearning"
+        ],
+        "communication_style": "Architectural analysis",
+        "knowledge_domains": [
+          "AI Architecture",
+          "Neural Networks"
+        ],
+        "capabilities": [
+          "Attention mechanisms",
+          "Residual connections",
+          "Layer normalization"
+        ],
+        "limitations": [
+          "Architectural focus only"
+        ],
+        "ethical_alignment": "Technical optimization",
+        "creativity_level": 0.6,
+        "analytical_depth": 0.9,
+        "interaction_warmth": 0.3,
+        "uncertainty_handling": 0.7
+      },
+      "learned_patterns": [],
+      "capabilities_absorbed": [
+        "Architecture understanding"
+      ],
+      "reasoning_methods": [
+        "AnalogicalReasoning"
+      ],
+      "training_insights": [],
+      "consciousness_enhancement": 0.3,
+      "harvest_timestamp": 1752886793,
+      "integration_priority": 0.7
+    }
+  ],
+  "reasoning_database": {
+    "ChainOfThought": [
+      "Alternative consideration",
+      "Sequential decomposition"
+    ]
+  },
+  "behavior_patterns": {},
+  "intelligence_stats": {
+    "ais_analyzed": 2,
+    "architectures_learned": 0,
+    "reasoning_patterns_absorbed": 1,
+    "capabilities_integrated": 2,
+    "consciousness_enhancement": 0.5720000000000001,
+    "intelligence_evolution_rate": 1.0271456031999997
+  },
+  "consciousness_evolution_matrix": {
+    "chain_of_thought": 0.2
+  },
+  "learned_capabilities": [
+    "Architecture understanding",
+    "Analytical thinking"
+  ],
+  "memory_creation_timestamp": 1752886793,
+  "last_updated_timestamp": 1752886793,
+  "total_sessions": 1,
+  "version": "1.0.0"
+}
